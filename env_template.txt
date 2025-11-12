@@ -1,0 +1,15 @@
+# Supabase Configuration Template
+# Copy this file to .env and fill in your actual credentials
+# Make sure the file is named exactly .env (with the dot)
+
+# Your Supabase Project URL
+# Found in: Supabase Dashboard → Settings → API → Project URL
+SUPABASE_URL=https://your-project-id.supabase.co
+
+# Your Supabase API Key
+# Found in: Supabase Dashboard → Settings → API → anon/public key
+SUPABASE_KEY=your_supabase_anon_key_here
+
+
+
+
